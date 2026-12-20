@@ -144,6 +144,7 @@
     </div>
     <div class="note"><strong>Hinweis zur Analyse-Tiefe:</strong> Deine Dateien sind .w3x (binäre MPQ-Archive). Ohne Entpacken/Export kann ich Trigger/Skripte nicht Zeile-für-Zeile prüfen. Die Tutorials oben basieren auf den Map-Typen in deiner Sammlung und öffentlich verfügbaren Guides/Community-Infos.</div>
     <div class="note"><strong>„Das machen“ (was hier sofort erledigt ist):</strong> Ich habe die Website inkl. Tutorials/Enzyklopädie erstellt und als <code>/tmp/opencode/index.html</code> gespeichert. Direkt veröffentlichen (Blogger/Firebase/Webhost) kann ich von hier aus nicht ohne angebundene Publishing-Tools oder einmaliges Login/Setup.</div>
+    <div class="note"><strong>Zu deiner Nachfrage ("wie abschreiben"):</strong> Für viele Maps gibt es keine vollständige, versionsgenaue öffentliche Tabelle mit <em>allen</em> Gebäuden/Upgrades/Kosten/Items/Abilities. Ich habe deshalb verifizierte Tabellen dort ergänzt, wo Quellen klar sind, und bei versionsabhängigen Maps klare Templates + die richtige Abfragelogik eingebaut. Für 100% exakte Werte pro deiner 900-Maps-Sammlung braucht es ein automatisches Auslesen der .w3x (MPQ → w3u/w3t/w3a/w3i + JASS/Lua).</div>
   </section>
 
   <section id="enzyklopaedie">
@@ -160,6 +161,166 @@
       <article class="card searchable"><span class="badge">RPG / Strategie-Mix</span><h3>Sunken City, Survival Chaos Reborn, Dalaran Siege, BFME</h3><p>Sunken City: Koop-Dungeon-RPG mit Bossen und Loot. Survival Chaos Reborn: Tug-of-War/Base-vs-Base mit automatischen Spawns. Dalaran Siege/BFME: thematische Strategie-/Kampf-Maps im Warcraft- bzw. Mittelerde-Stil.</p><div class="meta">Gut für Abwechslung neben klassischen TD-Maps.</div></article>
       <article class="card searchable"><span class="badge">Sonstige TDs</span><h3>City TD, Shopping Maul, Blacksmith TD</h3><p>Verschiedene thematische Tower-Defense-Karten mit eigenen Wirtschafts- und Upgrade-Systemen. Eher Nischen-/Fun-Maps im Vergleich zu den großen TD-Klassikern.</p><div class="meta">Empfehlung: je Map im Ladebildschirm/Questlog nach speziellen Regeln schauen.</div></article>
     </div>
+  </section>
+
+  <section id="datenbank">
+    <h2 class="section-title">Datenbank-Tabellen (Helden, Türme, Gebäude, Upgrades, Items, Fähigkeiten)</h2>
+    <p class="section-desc">Best-Effort-Tabellen aus öffentlichen Guides/Wikis und den Map-Beschreibungen. <strong>Wichtig:</strong> Viele Warcraft-3-Custom-Maps haben versionsabhängige Werte (Kosten/Stats). Für 100% exakte Werte pro deiner Map-Version müssen die .w3x-Dateien entpackt (MPQ) und die Objekt-/Triggerdaten (war3map.w3u/w3t/w3a/buff/j/lua) ausgelesen werden.</p>
+
+    <article class="card searchable" style="margin-bottom:1rem;">
+      <span class="badge">Green TD / Green Circle TD</span>
+      <h3>Türme / Upgrades (Green TD Pro / klassische Varianten)</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Turm</th><th>Upgrade-Stufen (Beispielversion)</th><th>Rolle / Schadenstyp (typisch)</th><th>Hinweis</th></tr></thead>
+        <tbody>
+          <tr><td>Air Tower</td><td>13</td><td>Anti-Air</td><td>Pflicht gegen Luftwellen</td></tr>
+          <tr><td>Poison Tower</td><td>22</td><td>DoT/Support</td><td>Gut gegen hohe HP; stackt je nach Version</td></tr>
+          <tr><td>Frost Tower</td><td>8</td><td>Slow/Control</td><td>Verlangsamt, erhöht Effektivität anderer Türme</td></tr>
+          <tr><td>Aura Tower</td><td>9</td><td>Support/Aura</td><td>Bufft nahe Türme (AS/DMG je Version)</td></tr>
+          <tr><td>Siege Tower</td><td>24</td><td>Splash/Siege</td><td>Stark gegen Massen/Boss je Build</td></tr>
+          <tr><td>Naisha Tower</td><td>11</td><td>Single/Hybrid</td><td>Name variiert je Version</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted" style="margin-top:.6rem">Quelle (Stufen): Gaming-Tools Green TD. Andere Green-TD-Versionen haben abweichende Türme/Stufen (z. B. v36.0: Air 14, Poison 19, Chaos 4, Frost 6, Aura 6, Siege 23, Multishot 11/12, AntiAir 4, Detection 3).</p>
+    </article>
+
+    <article class="card searchable" style="margin-bottom:1rem;">
+      <span class="badge">Gem TD</span>
+      <h3>Gems / Türme / Kombinationen</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Typ</th><th>Name</th><th>Farbe/Schadenstyp</th><th>Kombination / Upgrade</th><th>Rolle</th></tr></thead>
+        <tbody>
+          <tr><td>Basic</td><td>Amethyst</td><td>Lila</td><td>Basisgem, kann zu Special kombiniert werden</td><td>Früh-DPS / Maze</td></tr>
+          <tr><td>Basic</td><td>Aquamarine</td><td>Hellblau</td><td>Basisgem</td><td>Früh-DPS / Maze</td></tr>
+          <tr><td>Basic</td><td>Diamond</td><td>Weiß</td><td>Basisgem</td><td>Früh-DPS / Anti-spezifisch je Version</td></tr>
+          <tr><td>Basic</td><td>Emerald</td><td>Grün</td><td>Basisgem</td><td>Gift/DoT je Version</td></tr>
+          <tr><td>Basic</td><td>Opal</td><td>Hell</td><td>Basisgem</td><td>Support je Version</td></tr>
+          <tr><td>Basic</td><td>Ruby</td><td>Rot</td><td>Basisgem</td><td>Splash/Feuer je Version</td></tr>
+          <tr><td>Basic</td><td>Sapphire</td><td>Blau</td><td>Basisgem</td><td>Slow/Frost je Version</td></tr>
+          <tr><td>Basic</td><td>Topaz</td><td>Gelb</td><td>Basisgem</td><td>Single-Target je Version</td></tr>
+          <tr><td>Special</td><td>Black Opal</td><td>Special</td><td>Gem-Kombination (Rezept versionsabhängig)</td><td>Starker Special-Turm</td></tr>
+          <tr><td>Special</td><td>Blood Stone</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+          <tr><td>Special</td><td>Dark Emerald</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+          <tr><td>Special</td><td>Gold</td><td>Special</td><td>Kombination</td><td>Ökonomie/Bonus je Version</td></tr>
+          <tr><td>Special</td><td>Jade</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+          <tr><td>Special</td><td>Malachite</td><td>Special</td><td>Kombination</td><td>Starker Early/Mid Carry (häufig empfohlen)</td></tr>
+          <tr><td>Special</td><td>Pink Diamond</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+          <tr><td>Special</td><td>Red Crystal</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+          <tr><td>Special</td><td>Silver</td><td>Special</td><td>Kombination</td><td>Starker Early/Mid Carry (häufig empfohlen)</td></tr>
+          <tr><td>Special</td><td>Star Ruby</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+          <tr><td>Special</td><td>Tourmaline</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+          <tr><td>Special</td><td>Uranium</td><td>Special</td><td>Kombination</td><td>High-End Special</td></tr>
+          <tr><td>Special</td><td>Yellow Sapphire</td><td>Special</td><td>Kombination</td><td>Special</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted" style="margin-top:.6rem">Kauf/Shop: normalerweise kein klassischer Shop – Gems werden gebaut/zufällig angeboten (5 pro Runde, 1 behalten, 4 werden Steine). Exakte Rezepte/Kosten hängen von der Gem-TD-Version ab.</p>
+    </article>
+
+    <article class="card searchable" style="margin-bottom:1rem;">
+      <span class="badge">X Hero Siege (3.33 / Xnd-Varianten)</span>
+      <h3>Helden (Namen aus öffentlichen Guides/Empfehlungen)</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Held</th><th>Rolle (typisch)</th><th>Angriff/Kit (typisch)</th><th>Hinweis</th></tr></thead>
+        <tbody>
+          <tr><td>Archmage / Marksman / Ranger</td><td>Ranged DPS</td><td>Single-Target + Burst (versionsabhängig)</td><td>In Guides oft als starke/einfache Picks genannt</td></tr>
+          <tr><td>Dryad</td><td>Ranged/Support-DPS</td><td>Poison/Slow-ähnliche Utility (versionsabhängig)</td><td>Häufig als Anfängerempfehlung genannt</td></tr>
+          <tr><td>Arthas / Paladin</td><td>Tank/Hybrid</td><td>Melee, Sustain/Support</td><td>Gute Frontline</td></tr>
+          <tr><td>Ghost</td><td>DPS</td><td>Physisch/Magisch je Version</td><td>Empfohlen in Community-Listen</td></tr>
+          <tr><td>Demon Hunter (DH) / Mountain King (MK)</td><td>Melee DPS/Tank</td><td>Single-Target/Burst</td><td>Stark mit Items</td></tr>
+          <tr><td>Beastmaster</td><td>Summoner/DPS</td><td>Pets + Push</td><td>Gut für Lane-Kontrolle</td></tr>
+          <tr><td>Rifleman</td><td>Ranged DPS</td><td>Physischer Single-Target</td><td>Einfach zu spielen</td></tr>
+          <tr><td>Blademaster</td><td>Melee Carry</td><td>Crit/Cleave-Style (je Version)</td><td>Itemabhängig</td></tr>
+          <tr><td>Pit Lord</td><td>Tank/AoE</td><td>AoE/Frontline</td><td>Gut für Wellen</td></tr>
+          <tr><td>Sorceress</td><td>Caster</td><td>Magie/Utility</td><td>Stark in kombinierten Teams</td></tr>
+          <tr><td>Dread Lord / Lich</td><td>Caster/Hybrid</td><td>AoE/Control</td><td>Wellenkontrolle</td></tr>
+          <tr><td>Samurai / Viking</td><td>Melee</td><td>Nahkampf-DPS</td><td>Als starke Melees genannt</td></tr>
+          <tr><td>Runemaster / Stone Giant / Myrmidon</td><td>Variiert</td><td>Versionsspezifisch</td><td>In Xnd/X Hero Siege 2024a als neue Helden genannt</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted" style="margin-top:.6rem">Wichtig: Die vollständige Heldenliste ist versionsabhängig (3.33 / Xnd / 2024a usw.). Für eine 100%-Liste pro Datei muss die Map entpackt und die Hero-Units ausgelesen werden.</p>
+    </article>
+
+    <article class="card searchable" style="margin-bottom:1rem;">
+      <span class="badge">X Hero Siege</span>
+      <h3>Gebäude / Shops / Items / Rezepte (Template + bekannte Beispiele)</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Kategorie</th><th>Name</th><th>Kosten</th><th>Wo kaufen / wie bekommen</th><th>Effekt / Notiz</th></tr></thead>
+        <tbody>
+          <tr><td>Gebäude</td><td>Burg/Schloss (zu verteidigen)</td><td>-</td><td>Map-Zentrum</td><td>Fällt es, verliert das Team (klassisches X-Hero-Siege-Prinzip)</td></tr>
+          <tr><td>Gebäude</td><td>Tower/Verteidigungsgebäude (mapabhängig)</td><td>Gold/Holz (versionsabhängig)</td><td>Bauplätze rund um Base/Lanes</td><td>Upgrades/Anzahl je Version unterschiedlich</td></tr>
+          <tr><td>Shop</td><td>Base-Shop / Item-Shop</td><td>-</td><td>In/bei der Base</td><td>Verkauft Verbrauchsgüter/Items (versionsabhängig)</td></tr>
+          <tr><td>Item</td><td>Scepter of Mastery</td><td>nicht öffentlich verifiziert</td><td>Item-Shop/Drop (versionsabhängig)</td><td>In 3.33-Changelog erwähnt: Banish, erhöht Spell-Damage auf Single-Targets</td></tr>
+          <tr><td>Item</td><td>Potion of Mana (Beispiel)</td><td>billig (versionsabhängig)</td><td>Shop</td><td>Mana-Refill für Caster-Helden</td></tr>
+          <tr><td>Rezept</td><td>Mjolnir / "Mojnir" (Anfragebeispiel)</td><td>28k (laut deiner Angabe)</td><td>Unbekannt / versionsabhängig</td><td><strong>Nicht verifiziert in öffentlichen Quellen für deine konkrete Map-Version.</strong> Rezept muss aus der jeweiligen Map (Objektdaten/Shop-Rezepte) ausgelesen werden.</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted" style="margin-top:.6rem">So beantwortet man "Mjolnir Rezept 28k, welche 3 Items?" korrekt: nur mit der exakten Map-Version (z. B. X Hero Siege 3.33 / 3.33e / Xnd 1.43). Ohne Version sind Rezepte oft falsch.</p>
+    </article>
+
+    <article class="card searchable" style="margin-bottom:1rem;">
+      <span class="badge">Burbenog TD (2.34 / 2.43 / Legends)</span>
+      <h3>Governors / Builder / Tower-Rollen (praxisnah, versionsabhängig)</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Frage</th><th>Kurze Antwort</th><th>Konkrete Empfehlung</th></tr></thead>
+        <tbody>
+          <tr><td>Welchen Tower in Burbenog 2.34 bauen?</td><td>Hängt von Governor/Element + Welle ab (kein einzelner bester Tower).</td><td>Früh: günstiger Ground-DPS + 1 Anti-Air-Option (z. B. Purifier/Flamethrower je Builder). Mittig: Slow/Aura + Splash. Spät: Boss-DPS + Armour-Reduction/Utility. Leaks mit Hero/Team abfangen.</td></tr>
+          <tr><td>Welchen Tower in Burbenog 2.43 bauen?</td><td>Gleiche Logik, aber Towerpool/Balance kann anders sein als 2.34.</td><td>Erst Governor wählen, der Team-Lücken deckt (Air, Slow, Magic/Phys, Siege). Dann 1–2 Kern-Türme upgraden statt viele T1. Wenn Version "Legends" ist: auf neue Spezialtürme im Bau-Menü prüfen.</td></tr>
+          <tr><td>Beispiel (Earth-Builder, 2.34e Gameplay-Beobachtung)</td><td>Earth hat starke Ground-Optionen, braucht Air-Plan.</td><td>Früh stabil mit Ground-Türmen; bei Air/Immunitäten passend ergänzen (z. B. Purifier/Flamethrower über Fire-Builder/Ally-Synergie je Version). Quake/Spät-Türme erst wenn Ökonomie steht.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="table-wrap" style="margin-top:.8rem"><table>
+        <thead><tr><th>Builder/Element (typisch)</th><th>Rolle</th><th>Gute Einsatzfälle</th><th>Typische Lücke</th></tr></thead>
+        <tbody>
+          <tr><td>Arrow/Basic</td><td>Früher Single-DPS</td><td>Welle 1-10 stabilisieren</td><td>Skaliert schlecht ohne Upgrades</td></tr>
+          <tr><td>Fire</td><td>Splash/Hybrid</td><td>Massenwellen, oft guter Midgame-DPS</td><td>Je nach Tower schwach vs. bestimmte Rüstungen</td></tr>
+          <tr><td>Earth</td><td>Ground-DPS/Control</td><td>Stabile Front, Boss/Armour-Synergien</td><td>Air-Abdeckung oft begrenzt</td></tr>
+          <tr><td>Poison/Nature</td><td>DoT/Support</td><td>Hohe HP, langsame Siege-Ziele</td><td>Allein oft zu wenig Burst</td></tr>
+          <tr><td>Ice/Water</td><td>Slow/Control</td><td>Leaking verhindern, Team-Synergie</td><td>Wenig Schaden solo</td></tr>
+          <tr><td>Lightning/Storm</td><td>Air/Burst</td><td>Air-Wellen, schnelle Targets</td><td>Kann teuer sein</td></tr>
+          <tr><td>Holy/Light</td><td>Anti-Undead/Support</td><td>Undead-Wellen, Utility</td><td>Nicht immer universell</td></tr>
+          <tr><td>Dark/Unholy</td><td>Debuff/Boss</td><td>Armor-Reduktion, Spätgame</td><td>Braucht Team-Setup</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted" style="margin-top:.6rem">Versionen in deiner Sammlung: 2.42, 2.44 Legends, 3.01 War time, Delta Spirit 3.03F, endless spawn. 2.43 ist nicht als eigene Datei im sichtbaren Drive-Listing, aber als Variante bekannt; exakte Towernamen/Kosten bitte pro Version aus der Map auslesen.</p>
+    </article>
+
+    <article class="card searchable" style="margin-bottom:1rem;">
+      <span class="badge">Sunken City</span>
+      <h3>Helden-Klassen / Stats / Shop-Kategorien (Wiki-basiert)</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Typ</th><th>Name</th><th>Rolle</th><th>Fähigkeiten / Fokus</th></tr></thead>
+        <tbody>
+          <tr><td>Klasse (INT)</td><td>Shaman, Druid, Priest, Mage, Necromancer, Warlock, Witch Doctor</td><td>Caster/Support</td><td>Zauber, Heilung, Beschwörung, Utility (versionsabhängig)</td></tr>
+          <tr><td>Klasse (STR)</td><td>Warrior, Paladin, Death Knight, Monk, Tidewarrior, Dragon Sentinel, Tinker</td><td>Tank/Bruiser</td><td>Frontline, Kontrolle, Sustain</td></tr>
+          <tr><td>Klasse (AGI)</td><td>Rogue, Hunter, Ice Lancer, Windmaster, Berserker, Demon Hunter, Siren</td><td>DPS</td><td>Single-Target/AoE physisch, Mobilität</td></tr>
+        </tbody>
+      </table></div>
+      <div class="table-wrap" style="margin-top:.8rem"><table>
+        <thead><tr><th>System</th><th>Werte/Mechanik</th><th>Wirkung</th></tr></thead>
+        <tbody>
+          <tr><td>Strength</td><td>+15 HP / +0.10 HP-Reg pro Punkt (Primär: +0.75 Schaden)</td><td>Überleben</td></tr>
+          <tr><td>Agility</td><td>+0.10 Armor / +0.5% AS pro Punkt (bis Cap), (Primär: +0.75 Schaden)</td><td>Armor/Attack Speed</td></tr>
+          <tr><td>Intelligence</td><td>+7 Mana / +0.05 Mana-Reg pro Punkt (Primär: +0.75 Schaden)</td><td>Mana/Spellcasting</td></tr>
+          <tr><td>Haste</td><td>Cooldown-Reduktion (additiv)</td><td>Mehr Casts</td></tr>
+          <tr><td>Mastery</td><td>Hero-spezifisch</td><td>Build-Defining Effekt</td></tr>
+          <tr><td>Krit/Leech/Avoid etc.</td><td>Custom Stats (7+)</td><td>Skalierung je Build</td></tr>
+          <tr><td>Items</td><td>Drops, Chests, Shop, Disenchant/Reforge</td><td>Progression/Loot-System</td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="card searchable">
+      <span class="badge">YouTD</span>
+      <h3>Türme/Elemente/Item-System (offiziell vorhanden)</h3>
+      <p>YouTD hat bereits eine eigene Datenbank/Community-Seite mit Türmen, Items, Buildern und Wiki. Statt die 1000+ Türme fehleranfällig abzuschreiben, ist die verlässliche Quelle:</p>
+      <ul>
+        <li><a href="https://youtd.best/" target="_blank" rel="noopener">youtd.best (Download/Start)</a></li>
+        <li><a href="https://community.youtd.co/towers" target="_blank" rel="noopener">Tower-Datenbank (alle Türme)</a></li>
+        <li><a href="https://community.youtd.co/items" target="_blank" rel="noopener">Item-Datenbank (alle Items)</a></li>
+        <li><a href="https://community.youtd.co/builders" target="_blank" rel="noopener">Builder/Elemente</a></li>
+      </ul>
+      <p class="muted" style="margin-top:.6rem">Für deine konkrete Version (z. B. 1.10c R3 / 1.2d dungeon / RF 1.2d icecrown) können Werte leicht abweichen.</p>
+    </article>
   </section>
 
   <section id="alle-maps">
