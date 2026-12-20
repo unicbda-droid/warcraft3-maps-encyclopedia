@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warcraft III Custom Map Enzyklopädie & Tutorials</title>
+  <style>
+    :root{--bg:#0f131a;--bg2:#151b27;--card:#181f2b;--border:#2a3447;--text:#e6ecf5;--muted:#9aa7bd;--gold:#f0b946;--gold-soft:rgba(240,185,70,.14);--accent:#4fa3ff;--green:#63d297}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:radial-gradient(circle at top,#1b2435 0%,var(--bg) 55%);color:var(--text);line-height:1.6}
+    a{color:var(--accent)}
+    header{border-bottom:1px solid var(--border);padding:2.2rem 1.5rem 1.6rem;text-align:center;background:rgba(15,19,26,.85);backdrop-filter:blur(8px);position:sticky;top:0;z-index:5}
+    header h1{font-size:2rem;color:var(--gold);margin-bottom:.35rem}
+    header p{color:var(--muted);max-width:860px;margin:0 auto 1rem}
+    nav{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-bottom:1rem}
+    nav a{color:var(--text);text-decoration:none;border:1px solid var(--border);padding:.35rem .8rem;border-radius:999px;font-size:.9rem;background:var(--bg2)}
+    nav a:hover{border-color:var(--gold);color:var(--gold)}
+    .search-box{max-width:520px;margin:0 auto}
+    .search-box input{width:100%;padding:.75rem 1rem;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:1rem;outline:none}
+    .search-box input:focus{border-color:var(--gold)}
+    main{max-width:1200px;margin:1.8rem auto;padding:0 1.25rem 3rem}
+    section{margin-bottom:2.2rem}
+    h2.section-title{font-size:1.5rem;margin-bottom:.35rem;color:#fff}
+    .section-desc{color:var(--muted);margin-bottom:1rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.2rem;display:flex;flex-direction:column;gap:.65rem}
+    .card:hover{border-color:#3c4f6d}
+    .badge{display:inline-block;align-self:flex-start;background:var(--gold-soft);color:var(--gold);font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}
+    .card h3{font-size:1.2rem;color:#fff}
+    .card p,.card li{color:var(--muted);font-size:.94rem}
+    .card ul,.card ol{padding-left:1.2rem}
+    .meta{margin-top:auto;padding-top:.7rem;border-top:1px solid var(--border);font-size:.84rem;color:var(--accent)}
+    .tutorial-steps{display:grid;gap:.7rem}
+    .step{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:10px;padding:.8rem}
+    .step strong{color:#fff}
+    .note{background:rgba(79,163,255,.08);border:1px solid rgba(79,163,255,.25);padding:.8rem 1rem;border-radius:10px;color:#cfe4ff;margin-top:.8rem}
+    .table-wrap{overflow:auto;border:1px solid var(--border);border-radius:12px;background:var(--card)}
+    table{width:100%;border-collapse:collapse;min-width:760px}
+    th,td{padding:.75rem .8rem;border-bottom:1px solid var(--border);text-align:left;font-size:.92rem}
+    th{background:#121824;color:#fff;cursor:pointer;user-select:none;white-space:nowrap}
+    th:hover{color:var(--gold)}
+    tr:hover td{background:rgba(255,255,255,.02)}
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:.12rem .5rem;border-radius:999px;background:#1f2a3a;color:#c9d7ec;font-size:.78rem;border:1px solid #31425d}
+    footer{text-align:center;color:var(--muted);font-size:.85rem;padding:1.5rem;border-top:1px solid var(--border)}
+    .hidden{display:none !important}
+    @media (max-width:700px){header h1{font-size:1.6rem}main{padding:0 .9rem 2rem}}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Warcraft III Custom Map Enzyklopädie</h1>
+  <p>Übersicht, Tutorials und Strategien zu deinen hochgeladenen .w3x-Maps (Google Drive). Enthält auch Hinweise zu vorhandenen Wikis/Guides und eine sortierbare Dateiliste.</p>
+  <nav>
+    <a href="#tutorials">Tutorials</a>
+    <a href="#enzyklopaedie">Enzyklopädie</a>
+    <a href="#quellen">Wikis & Quellen</a>
+    <a href="#dateien">Dateiliste</a>
+  </nav>
+  <div class="search-box"><input id="searchInput" type="text" placeholder="Suche nach Map, Genre, Stichwort (z. B. Green TD, Burbenog, Element, Gem, RPG)..." /></div>
+</header>
+<main>
+  <section id="tutorials">
+    <h2 class="section-title">Tutorials & Spielanleitungen</h2>
+    <p class="section-desc">Praxisnahe Schnellstarts für die wichtigsten Map-Typen aus deiner Sammlung. (Allgemeine Strategien; Details können je nach Map-Version leicht abweichen.)</p>
+    <div class="grid">
+      <article class="card searchable">
+        <span class="badge">Green TD / Green Circle TD</span>
+        <h3>Green Circle TD – Schnellstart</h3>
+        <div class="tutorial-steps">
+          <div class="step"><strong>1. Früh stabilisieren:</strong> Baue früh 4 Türme (je ein Element), statt nur einen Turmtyp zu spammen. Einseitige Boards scheitern oft um Welle 11–12.</div>
+          <div class="step"><strong>2. Wirtschaft aufbauen:</strong> Errichte früh Holz- und Stein-Camps (bzw. die map-spezifischen Ressourcen). Fähigkeiten/Upgrades sind kein Bonus, sondern Pflicht.</div>
+          <div class="step"><strong>3. Upgraden statt spammen:</strong> Wenige starke Türme sind meist besser als viele Tier-1-Türme. Plane Gold für Spike-Wellen ein.</div>
+          <div class="step"><strong>4. Wellenpanel lesen:</strong> Achte auf kommende Rüstungen/Elemente, Flugwellen, Sieges und Boss-Wellen. Baue passend um.</div>
+          <div class="step"><strong>5. Teamplay:</strong> Creeps laufen im Kreis weiter zur nächsten Basis. Lieber Leaks gemeinsam stoppen als nur Kills farmen.</div>
+        </div>
+        <div class="meta">Typische Spikes: Wellen 5/7/10, Siege alle 12, Boss alle 30 (versionsabhängig).</div>
+      </article>
+
+      <article class="card searchable">
+        <span class="badge">Burbenog TD</span>
+        <h3>Burbenog TD – Schnellstart</h3>
+        <div class="tutorial-steps">
+          <div class="step"><strong>1. Governor/Builder wählen:</strong> Deine Wahl bestimmt, welche Türme/Elemente du bauen kannst. Wähle so, dass das Team Lücken abdeckt (Ground, Air, Slow, Splash, Boss-DPS).</div>
+          <div class="step"><strong>2. Früh Kills sichern:</strong> Baue kosteneffiziente Türme, um früh Gold zu generieren, aber verliere keine Leben durch Gier.</div>
+          <div class="step"><strong>3. Teamwork nutzen:</strong> Leaks laufen zum nächsten Spieler. Kommuniziere, tausche/verkaufe Türme bei Bedarf und unterstütze Schwachstellen.</div>
+          <div class="step"><strong>4. Spezialfälle planen:</strong> Halte Antworten für Flug, Immunitäten, schnelle Wellen und Siege/Bosse bereit.</div>
+          <div class="step"><strong>5. Helden gezielt:</strong> Nutze Helden zum Leaken-Fangen, für Auren/Skills und zur Stabilisierung in kritischen Wellen.</div>
+        </div>
+        <div class="meta">Kernprinzip: feste Bauplätze + Rollenverteilung + starke Teamkoordination.</div>
+      </article>
+
+      <article class="card searchable">
+        <span class="badge">YouTD</span>
+        <h3>YouTD – Schnellstart</h3>
+        <div class="tutorial-steps">
+          <div class="step"><strong>1. Element-Kombo wählen:</strong> Wähle zu Beginn Elemente mit klarer Synergie (z. B. Single-/AoE-Mix + Utility).</div>
+          <div class="step"><strong>2. Türme leveln lassen:</strong> YouTD belohnt Erfahrungspunkte. Ein gut gefütterter Turm mit Items kann mehr wert sein als viele neue Türme.</div>
+          <div class="step"><strong>3. Items nutzen:</strong> Gegner droppen Items – verteile sie sinnvoll (DPS, Attack Speed, Range, Utility).</div>
+          <div class="step"><strong>4. Auf Wellentyp reagieren:</strong> Prüfe Rüstung/Immunitäten und passe Schadenstypen/Elemente an.</div>
+          <div class="step"><strong>5. Ökonomie & Bauplätze:</strong> Investiere in starke Kern-Türme und halte Platz für Upgrades/Kombos frei.</div>
+        </div>
+        <div class="meta">RPG-TD: XP, Items und Build-Synergien sind wichtiger als reines Mass-Bauen.</div>
+      </article>
+
+      <article class="card searchable">
+        <span class="badge">Element TD</span>
+        <h3>Element TD – Schnellstart</h3>
+        <div class="tutorial-steps">
+          <div class="step"><strong>1. Erstes Element klug wählen:</strong> Anfängerfreundlich ist oft Fire/Nature (je nach Version). Wähle nicht zufällig.</div>
+          <div class="step"><strong>2. Wenige, starke Türme:</strong> Früh keine 30 Türme bauen. Ziel: stabil mit wenigen Türmen durch die ersten Wellen.</div>
+          <div class="step"><strong>3. Element-Kombos planen:</strong> Dual-/Triple-Element-Türme sind der Kern. Kombiniere so, dass verschiedene Rüstungen abgedeckt werden.</div>
+          <div class="step"><strong>4. Zinsen beachten:</strong> Nicht alles sofort ausgeben. Gespartes Gold bringt Zinsen und beschleunigt den Power-Spike.</div>
+          <div class="step"><strong>5. Alle 5 Wellen Element wählen:</strong> Plane die nächsten Picks im Voraus (dein Build entscheidet den Spielverlauf).</div>
+        </div>
+        <div class="meta">Kernmechanik: Element-Rock-Paper-Scissors + Zins-Ökonomie + Tower-Kombos.</div>
+      </article>
+
+      <article class="card searchable">
+        <span class="badge">Gem TD</span>
+        <h3>Gem TD – Schnellstart</h3>
+        <div class="tutorial-steps">
+          <div class="step"><strong>1. Maze bewusst bauen:</strong> Jeder gesetzte Stein formt den Pfad. Baue lange Wege, aber blockiere dich nicht selbst.</div>
+          <div class="step"><strong>2. 5 Steine pro Runde:</strong> Du platzierst 5 zufällige Steine; einer bleibt als Turm, vier werden Felsen (Mauern).</div>
+          <div class="step"><strong>3. Kombinationen merken:</strong> Halte Ausschau nach Rezepten für Special Gems (starke Effekte/Auren/Slows).</div>
+          <div class="step"><strong>4. Qualität upgraden:</strong> Höhere Gem-Qualität bringt große DPS-Sprünge; plane Upgrades statt nur Breite.</div>
+          <div class="step"><strong>5. Luft/Boss vorbereiten:</strong> Stelle sicher, dass dein Build auch Air- und Boss-Wellen abdeckt.</div>
+        </div>
+        <div class="meta">Mix aus Maze-TD, RNG und Kombinations-Rezepten.</div>
+      </article>
+
+      <article class="card searchable">
+        <span class="badge">Hero Survival / Arena</span>
+        <h3>Hero Survival / X Hero / Orc Gladiators – Schnellstart</h3>
+        <div class="tutorial-steps">
+          <div class="step"><strong>1. Build planen:</strong> Wähle Fähigkeiten mit Synergie (Damage + Sustain + Utility/CC). Nicht zu viele aktive Skills ohne Mana-Plan.</div>
+          <div class="step"><strong>2. Positionierung:</strong> Kiten, choke-points nutzen, Fernkämpfer schützen, Aggro kontrollieren.</div>
+          <div class="step"><strong>3. Zwischen Wellen einkaufen:</strong> Priorisiere Überleben (HP/Armor/Heal) vor reinem Schaden, wenn du instabil bist.</div>
+          <div class="step"><strong>4. Bosse/Events:</strong> Cooldowns für gefährliche Wellen sparen; Fokusfeuer koordinieren.</div>
+          <div class="step"><strong>5. Teamrollen:</strong> Ein Tank/Frontliner + Damage Dealer + Support/CC funktioniert meist am zuverlässigsten.</div>
+        </div>
+        <div class="meta">Gilt für Custom Hero Survival, X Hero Reborn/Siege und Orc Gladiators-Varianten.</div>
+      </article>
+    </div>
+    <div class="note"><strong>Hinweis zur Analyse-Tiefe:</strong> Deine Dateien sind .w3x (binäre MPQ-Archive). Ohne Entpacken/Export kann ich Trigger/Skripte nicht Zeile-für-Zeile prüfen. Die Tutorials oben basieren auf den Map-Typen in deiner Sammlung und öffentlich verfügbaren Guides/Community-Infos.</div>
+    <div class="note"><strong>„Das machen“ (was hier sofort erledigt ist):</strong> Ich habe die Website inkl. Tutorials/Enzyklopädie erstellt und als <code>/tmp/opencode/index.html</code> gespeichert. Direkt veröffentlichen (Blogger/Firebase/Webhost) kann ich von hier aus nicht ohne angebundene Publishing-Tools oder einmaliges Login/Setup.</div>
+  </section>
+
+  <section id="enzyklopaedie">
+    <h2 class="section-title">Enzyklopädie (deine Map-Sammlung)</h2>
+    <p class="section-desc">Kurzprofile der wichtigsten Maps/Serien, die in deinem Google Drive gefunden wurden.</p>
+    <div class="grid">
+      <article class="card searchable"><span class="badge">Kooperatives TD</span><h3>Green TD / Green Circle TD</h3><p>Team-Tower-Defense für meist 8–10 Spieler. Gegner laufen über einen gemeinsamen Kreis/Pfad; Leaks gefährden das ganze Team. In deiner Sammlung stark vertreten (Summer, Autumn, Exa, Eternal, Apocalypse, Reforged-Varianten).</p><div class="meta">Stärken: Koop-Fokus, große Variantenvielfalt. Risiko: sehr große Dateien (teils &gt;100 MB).</div></article>
+      <article class="card searchable"><span class="badge">Team-TD</span><h3>Burbenog TD / Kerbenog TD</h3><p>Klassisches TD mit festen Bauplätzen und hoher Teamabhängigkeit. Verschiedene Governor/Builder bestimmen verfügbare Türme. Varianten in deiner Sammlung: v2.42, v2.44 Legends, Delta Spirit 3.03F, War time, endless spawn.</p><div class="meta">Kern: Rollenverteilung, Leak-Management, Boss/Siege-Planung.</div></article>
+      <article class="card searchable"><span class="badge">RPG-TD</span><h3>YouTD</h3><p>Tower Defense mit RPG-System: Türme sammeln XP, leveln und tragen Items. Hohe Build-Vielfalt durch Elemente und Drops. In deiner Sammlung: v1.10c R3, Dungeon, Icecrown.</p><div class="meta">Kern: Synergien, Itemisierung, langfristige Tower-Entwicklung.</div></article>
+      <article class="card searchable"><span class="badge">Elementar-TD</span><h3>Element TD</h3><p>Kombiniere 6 Elemente (Fire, Water, Nature, Earth, Light, Darkness) zu Dual-/Triple-Türmen. Zins-System belohnt Sparen. In deiner Sammlung: 4.3d beta 6.</p><div class="meta">Kern: Element-Counter, Economy (Zinsen), geplante Picks alle 5 Wellen.</div></article>
+      <article class="card searchable"><span class="badge">Mazing-TD</span><h3>Gem TD</h3><p>Maze-TD mit zufälligen Edelsteinen. 5 Steine platzieren, 1 behalten, 4 werden Mauern. Spezielle Kombinationen ergeben mächtige Special Gems. In deiner Sammlung: [BK's] Gem TD v4.0e.</p><div class="meta">Kern: Labyrinthbau + RNG + Rezepte.</div></article>
+      <article class="card searchable"><span class="badge">Hero Survival</span><h3>Custom Hero Survival / Balanced Hero Survival</h3><p>Baue einen Helden aus vielen Skills zusammen und überlebe Wellen in der Arena. Fokus auf Build-Crafting, Farm und Item-Upgrades. In deiner Sammlung: Z2.6/K2.9, Balanced Hero Survival alter v22.0b.</p><div class="meta">Kern: Skill-Synergien und Überlebensmanagement.</div></article>
+      <article class="card searchable"><span class="badge">Hero Defense / Arena</span><h3>X Hero Reborn & Orc Gladiators</h3><p>X Hero: Verteidige eine Basis/Schloss gegen Wellen (oft von mehreren Seiten) mit Helden-Fokus. Orc Gladiators: Arena-Survival gegen Gladiatoren/Monster/Bosse mit starkem Teamplay.</p><div class="meta">In deiner Sammlung: X Hero Reborn 1.2 & 2.88, Orc Gladiators 1.39hd/1.82b/1.82c.</div></article>
+      <article class="card searchable"><span class="badge">RPG / Strategie-Mix</span><h3>Sunken City, Survival Chaos Reborn, Dalaran Siege, BFME</h3><p>Sunken City: Koop-Dungeon-RPG mit Bossen und Loot. Survival Chaos Reborn: Tug-of-War/Base-vs-Base mit automatischen Spawns. Dalaran Siege/BFME: thematische Strategie-/Kampf-Maps im Warcraft- bzw. Mittelerde-Stil.</p><div class="meta">Gut für Abwechslung neben klassischen TD-Maps.</div></article>
+      <article class="card searchable"><span class="badge">Sonstige TDs</span><h3>City TD, Shopping Maul, Blacksmith TD</h3><p>Verschiedene thematische Tower-Defense-Karten mit eigenen Wirtschafts- und Upgrade-Systemen. Eher Nischen-/Fun-Maps im Vergleich zu den großen TD-Klassikern.</p><div class="meta">Empfehlung: je Map im Ladebildschirm/Questlog nach speziellen Regeln schauen.</div></article>
+    </div>
+  </section>
+
+  <section id="alle-maps">
+    <h2 class="section-title">Kurz-Tutorials für alle weiteren Maps deiner Liste</h2>
+    <p class="section-desc">Für Maps ohne großes eigenes Wiki gibt es hier kompakte, praxisnahe Einstiegshilfen (basierend auf dem jeweiligen Map-Typ/Genre).</p>
+    <div class="grid">
+      <article class="card searchable"><span class="badge">Arena</span><h3>Angel Arena</h3><p><strong>Ziel:</strong> Helden-Duelle/Teamfights, leveln und Items kaufen. <strong>Tutorial:</strong> Wähle einen Helden mit klarer Rolle (Tank/DPS/Support), farm frühe Creeps für Gold, kaufe früh Regeneration, meide Solo-Fights gegen 2+ Gegner und nutze das Shop-Timing zwischen Kämpfen.</p><div class="meta">Tipp: Karte/Shop-Shortcuts im Questlog prüfen (versionsabhängig).</div></article>
+      <article class="card searchable"><span class="badge">Tower Defense</span><h3>Blacksmith TD 0.9</h3><p><strong>Ziel:</strong> Wellen mit Türmen stoppen und Upgrades schmieden. <strong>Tutorial:</strong> Starte mit günstigen, zuverlässigen Türmen, investiere früh in zentrale Upgrades (Damage/Speed), halte Gold für Anti-Air/Boss-Wellen zurück und ersetze schwache Türme statt nur dazuzubauen.</p><div class="meta">Version 0.9 = frühe Version; Balance kann rau sein.</div></article>
+      <article class="card searchable"><span class="badge">Tower Defense</span><h3>City TD Team v5.0.6</h3><p><strong>Ziel:</strong> Team-Verteidigung auf Stadtkarte. <strong>Tutorial:</strong> Baue früh eine gemischte Verteidigung (Single-Target + Splash + Slow), koordiniere Bauplätze mit dem Team, blockiere keine Pfade ungewollt und spare für Wellen mit Immunität/Flug.</p><div class="meta">Team-TD: Leaks/Overruns gemeinsam abfangen.</div></article>
+      <article class="card searchable"><span class="badge">Tower Defense</span><h3>White TD 9.77p fix5</h3><p><strong>Ziel:</strong> Klassisches TD mit optimierten Builds. <strong>Tutorial:</strong> Lies den Questlog für Tower-Typen und Rüstungen, baue früh Anti-Air ein, fokussiere Upgrades auf wenige Kern-Türme und nutze Slow/Aura-Türme als Force-Multiplikator.</p><div class="meta">„fix5“ deutet auf Balance-/Bugfix-Stand hin.</div></article>
+      <article class="card searchable"><span class="badge">Tower Defense / Maul</span><h3>Shopping Maul FTW 1.1</h3><p><strong>Ziel:</strong> Maze/Maul-Style TD im Einkaufszentrum-Setting. <strong>Tutorial:</strong> Nutze Gebäude als Labyrinth, halte einen Not-Ausgang frei (kein Self-Block), kombiniere Tower-Typen gegen verschiedene Rüstungen und upgrade rechtzeitig vor Boss-Wellen.</p><div class="meta">Wenn du blockst, können Creeps einen anderen Weg nehmen/Leak auslösen (mapabhängig).</div></article>
+      <article class="card searchable"><span class="badge">Siege / Strategy</span><h3>Dalaran Siege v1.19</h3><p><strong>Ziel:</strong> Belagerung/Verteidigung rund um Dalaran. <strong>Tutorial:</strong> Sichere zuerst Einkommen/Basis, baue eine ausgewogene Armee (Front + Ranged + Caster), nutze Heldenfähigkeiten manuell und greife mit Timing an (nach Upgrade/Heal).</p><div class="meta">Kartenvariante: prüfe Teamseite (Angreifer/Verteidiger) beim Start.</div></article>
+      <article class="card searchable"><span class="badge">Hero/Arena RPG</span><h3>DBZ Tribute Elite 2.5 1.6c</h3><p><strong>Ziel:</strong> DBZ-Helden kämpfen, leveln und transformieren/skills ausbauen. <strong>Tutorial:</strong> Farm sichere Creeps/Quests zu Beginn, lerne die Skill-Reihenfolge deines Charakters, kaufe Regeneration und verteidige dich mit Team statt allein zu pushen.</p><div class="meta">Viele Tribute-Maps haben spezielle Commands im Chat – Questlog lesen.</div></article>
+      <article class="card searchable"><span class="badge">Footmen Wars</span><h3>Footmen Frenzy 5.9.7</h3><p><strong>Ziel:</strong> Footmen kaufen/aufwerten und gegnerische Base brechen. <strong>Tutorial:</strong> Investiere konstant in Einkommen/Spawn-Upgrades, halte eine gute Mix aus Masse und Upgrades, nutze Helden aktiv und timing-pushe mit großen Wellen.</p><div class="meta">Wirtschafts-Tempo ist entscheidend; nicht zu lange sparen.</div></article>
+      <article class="card searchable"><span class="badge">RPG / Roleplay</span><h3>Life of a Peasant (LOAP) A1 15</h3><p><strong>Ziel:</strong> Als Bauer/Charakter leben, Geld verdienen, Rollen spielen. <strong>Tutorial:</strong> Wähle einen Job (z. B. Farmer/Holzfäller), verdiene Startgold, kaufe Werkzeuge/Schutz, interagiere mit anderen Spielern und beachte Server-/Map-Regeln im Questlog.</p><div class="meta">Roleplay-Map: kein klassisches „Gewinnen“, sondern Sandbox.</div></article>
+      <article class="card searchable"><span class="badge">Minigames</span><h3>Uther Party 1.14 PL</h3><p><strong>Ziel:</strong> Minispiele gewinnen, Punkte sammeln. <strong>Tutorial:</strong> Lies jede Runden-Anweisung kurz, reagiere schnell auf das Minispiel-Goal (Rennen, Überleben, Sammeln) und nutze die Uther-/Skill-Mechanik je nach Runde.</p><div class="meta">Party-Map: Regeln wechseln pro Minispiel.</div></article>
+      <article class="card searchable"><span class="badge">Strategie / Tug-of-War</span><h3>Survival Chaos Reborn v1.59c</h3><p><strong>Ziel:</strong> Basis verteidigen, gegnerische Basis zerstören (Auto-Spawn). <strong>Tutorial:</strong> Baue Einkommen/Produktion ausgewogen, upgrade regelmäßig, halte Verteidigung gegen frühe Rushes stabil und koordiniere Push-Timings im Team.</p><div class="meta">Große Datei (96 MB): längere Ladezeit möglich.</div></article>
+      <article class="card searchable"><span class="badge">Koop-RPG</span><h3>Sunken City v2.5.2e</h3><p><strong>Ziel:</strong> Dungeon erkunden, Quests/Bosse schaffen, Loot sammeln. <strong>Tutorial:</strong> Spiele mit klaren Rollen (Tank/Healer/DPS), pullt nicht zu viele Gegner, teilt Items sinnvoll, speichert/kehrt nach Kämpfen zurück und lest Questhinweise für Rätsel.</p><div class="meta">Koop-Kommunikation ist wichtiger als Speed.</div></article>
+      <article class="card searchable"><span class="badge">Strategy/RPG</span><h3>BFME 4.7RC3</h3><p><strong>Ziel:</strong> Herr-der-Ringe-inspirierte Kämpfe/Strategie (mapabhängig). <strong>Tutorial:</strong> Sichere Ressourcen/Spawn-Punkte, nutze Helden als Anker, kombiniere Nahkampf + Fernkampf + Siege und spiele um wichtige Kartenpunkte statt nur Kills zu jagen.</p><div class="meta">„RC“ = Release Candidate; kleinere Bugs möglich.</div></article>
+      <article class="card searchable"><span class="badge">Test/Unbekannt</span><h3>2.w3x</h3><p><strong>Ziel:</strong> Unklar (sehr kleine Datei). <strong>Tutorial:</strong> In Warcraft III öffnen und Questlog/Mapname prüfen; bei nur 20 KB handelt es sich wahrscheinlich um einen Test, eine Demo oder eine unvollständige Datei.</p><div class="meta">Empfehlung: Datei in WC3 laden oder mit MPQ-Editor prüfen.</div></article>
+    </div>
+  </section>
+
+  <section id="quellen">
+    <h2 class="section-title">Wikis, Guides & vorhandene Tutorials (extern)</h2>
+    <p class="section-desc">Es gibt bereits viele Guides/Wikis – aber oft verstreut (Foren, YouTube, alte Map-Seiten). Diese Seite bündelt sie als Einstieg.</p>
+    <div class="grid">
+      <article class="card searchable"><span class="badge">Green Circle TD</span><h3>Green Circle TD</h3><ul>
+        <li><a href="https://gaming-tools.com/warcraft-3/green-circle-td/" target="_blank" rel="noopener">Gaming-Tools: Download/Übersicht</a></li>
+        <li><a href="https://www.hiveworkshop.com/threads/green-circle-td-around-ss-3-0a.350930/" target="_blank" rel="noopener">Hiveworkshop: Green Circle TD Around SS 3.0a</a></li>
+        <li><a href="https://www.youtube.com/watch?v=nFJ8vUbKZUI" target="_blank" rel="noopener">YouTube: Gameplay/Strategie (Vimp Gaming)</a></li>
+      </ul><div class="meta">Status: Tutorials/Gameplay vorhanden, kein einzelnes offizielles Zentral-Wiki.</div></article>
+
+      <article class="card searchable"><span class="badge">Burbenog TD</span><h3>Burbenog TD</h3><ul>
+        <li><a href="https://www.wc3maps.com/map/52082/Burbenog_TD_v2.3_with_tower_upgrades" target="_blank" rel="noopener">WC3Maps: Burbenog TD Seite</a></li>
+        <li><a href="https://www.hiveworkshop.com/threads/burbenog-td-idea-for-24-players.306393/" target="_blank" rel="noopener">Hiveworkshop: Diskussion/Strategie</a></li>
+        <li><a href="https://www.youtube.com/watch?v=T5yC4gbjpqQ" target="_blank" rel="noopener">YouTube: Burbenog TD Gameplay/Guide</a></li>
+      </ul><div class="meta">Status: Community-Guides vorhanden, aber versionsabhängig.</div></article>
+
+      <article class="card searchable"><span class="badge">Element TD</span><h3>Element TD</h3><ul>
+        <li><a href="https://gaming-tools.com/warcraft-3/element-td/" target="_blank" rel="noopener">Gaming-Tools: Element TD Übersicht</a></li>
+        <li><a href="https://forums.eletd.com/topic/945-basics-of-element-td" target="_blank" rel="noopener">EleTD Forum: Basics of Element TD</a></li>
+        <li><a href="https://forums.eletd.com/topic/133-element-td-the-concept" target="_blank" rel="noopener">EleTD Forum: The Concept (Kombos/Design)</a></li>
+      </ul><div class="meta">Status: Gute Community-Doku vorhanden (älteres Forum, aber sehr nützlich).</div></article>
+
+      <article class="card searchable"><span class="badge">YouTD</span><h3>YouTD</h3><ul>
+        <li><a href="https://youtd.best/" target="_blank" rel="noopener">youtd.best (Community-Homepage)</a></li>
+        <li><a href="https://youtd.best/about" target="_blank" rel="noopener">YouTD: About/Projektinfos</a></li>
+      </ul><div class="meta">Status: Projektseite vorhanden; detaillierte Spielmechanik oft in Discord/Map selbst.</div></article>
+
+      <article class="card searchable"><span class="badge">Gem TD / Sonstige</span><h3>Gem TD / Sunken City / Hero Survival</h3><ul>
+        <li><a href="https://www.hiveworkshop.com/" target="_blank" rel="noopener">Hiveworkshop (Map-Suche/Threads)</a></li>
+        <li><a href="https://www.epicwar.com/maps/" target="_blank" rel="noopener">EpicWar Maps (Archiv/Downloads)</a></li>
+        <li><a href="https://wc3maps.com/" target="_blank" rel="noopener">WC3Maps.com (Kartenarchiv)</a></li>
+      </ul><div class="meta">Status: meist fragmentierte Infos; gute zentrale Wiki-Seiten fehlen oft.</div></article>
+
+      <article class="card searchable"><span class="badge">Warcraft III Basics</span><h3>Allgemeine Warcraft-III-Grundlagen</h3><ul>
+        <li><a href="https://warcraft-gym.com/new-returning-players-guide-to-warcraft-iii" target="_blank" rel="noopener">WC3 Gym: Guide für neue/returnende Spieler</a></li>
+        <li><a href="https://www.ign.com/wikis/warcraft-iii-the-frozen-throne/Guide_part_6" target="_blank" rel="noopener">IGN: Warcraft III Guide</a></li>
+      </ul><div class="meta">Hilfreich für Hotkeys, Kamera, Wirtschaft, Basics.</div></article>
+    </div>
+  </section>
+
+  <section id="dateien">
+    <h2 class="section-title">Dateiliste aus deinem Google Drive (sortierbar)</h2>
+    <p class="section-desc">Klick auf die Spaltenüberschrift zum Sortieren. (Größen/Einträge basieren auf der im Chat sichtbaren Drive-Übersicht; bei Bedarf kann die Liste lokal aus einem Ordner neu generiert werden.)</p>
+    <div class="table-wrap">
+      <table id="mapsTable">
+        <thead>
+          <tr>
+            <th data-type="text">Map</th>
+            <th data-type="text">Genre</th>
+            <th data-type="size">Größe</th>
+            <th data-type="text">Dateiname</th>
+            <th data-type="text">Hinweis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class='searchable'><td>2.w3x</td><td><span class='pill'>Unbekannt / Custom</span></td><td data-sort='20.1 KB'>20.1 KB</td><td class='muted'>2.w3x</td><td class='muted'>Klein; vermutlich Test/Fragment</td></tr><tr class='searchable'><td>Angel Arena</td><td><span class='pill'>Hero Arena</span></td><td data-sort='1.6 MB'>1.6 MB</td><td class='muted'>Angel Arena (1) (2).w3x</td><td class='muted'>Klassische Arena-Variante</td></tr><tr class='searchable'><td>Balanced Hero Survival alter v22.0b</td><td><span class='pill'>Hero Survival</span></td><td data-sort='13.9 MB'>13.9 MB</td><td class='muted'>Balanced Hero Survival alter v22.0b.w3x</td><td class='muted'>Ältere Balanced-Version</td></tr><tr class='searchable'><td>Blacksmith TD 0.9</td><td><span class='pill'>Tower Defense</span></td><td data-sort='1.3 MB'>1.3 MB</td><td class='muted'>Blacksmith_TD_0.9.w3x</td><td class='muted'>Frühe Version</td></tr><tr class='searchable'><td>x Hero Reborn 1.2 ENG fix</td><td><span class='pill'>Hero Defense</span></td><td data-sort='2.1 MB'>2.1 MB</td><td class='muted'>BTNx_Hero_Reborn_1.2_ENG_fix.w3x</td><td class='muted'>Englische Fix-Version</td></tr><tr class='searchable'><td>x Hero Reborn 2.88</td><td><span class='pill'>Hero Defense</span></td><td data-sort='4.1 MB'>4.1 MB</td><td class='muted'>BTNx_Hero_Reborn_2.88.w3x</td><td class='muted'>Neuere Reborn-Version</td></tr><tr class='searchable'><td>Burbenog endless spawn</td><td><span class='pill'>Tower Defense</span></td><td data-sort='3.0 MB'>3.0 MB</td><td class='muted'>burbennog endless spawn.w3x</td><td class='muted'>Endless-Spawn-Variante (Duplikat vorhanden)</td></tr><tr class='searchable'><td>Burbenog TD v2.42</td><td><span class='pill'>Tower Defense</span></td><td data-sort='6.3 MB'>6.3 MB</td><td class='muted'>BurbenogTDv2.42.w3x</td><td class='muted'>Klassische Version</td></tr><tr class='searchable'><td>Burbenog TD v2.44 Legends</td><td><span class='pill'>Tower Defense</span></td><td data-sort='6.4 MB'>6.4 MB</td><td class='muted'>BurbenogTDv2.44Legends.w3x</td><td class='muted'>Legends-Variante</td></tr><tr class='searchable'><td>Burbenog TD Delta Spirit 3.03F</td><td><span class='pill'>Tower Defense</span></td><td data-sort='6.7 MB'>6.7 MB</td><td class='muted'>Burbenog TD Delta Spirit 3.03F.w3x</td><td class='muted'>Delta-Spirit-Version</td></tr><tr class='searchable'><td>Burbenog TD Delta Spirit v.3.03f</td><td><span class='pill'>Tower Defense</span></td><td data-sort='6.2 MB'>6.2 MB</td><td class='muted'>Burbenog TD Delta Spirit v.3.03f by Delta87[1].w3x</td><td class='muted'>Alternative Dateibenennung</td></tr><tr class='searchable'><td>Burbenog TD v3.01 War time</td><td><span class='pill'>Tower Defense</span></td><td data-sort='6.9 MB'>6.9 MB</td><td class='muted'>Burbenog TD v3.01 War time.w3x</td><td class='muted'>War-time-Variante</td></tr><tr class='searchable'><td>City TD Team v5.0.6</td><td><span class='pill'>Tower Defense</span></td><td data-sort='1.5 MB'>1.5 MB</td><td class='muted'>City_TD_Team_v5.0.6.w3x</td><td class='muted'>Team-TD im Stadt-Setting</td></tr><tr class='searchable'><td>Custom Hero Survival Z2.6 M9.8.18k</td><td><span class='pill'>Hero Survival</span></td><td data-sort='13.4 MB'>13.4 MB</td><td class='muted'>Custom Hero Survival Z2.6 M9.8.18k (1).w3x</td><td class='muted'>Custom-Skill-Survival</td></tr><tr class='searchable'><td>Custom Hero Survival K2.9 Z2.6</td><td><span class='pill'>Hero Survival</span></td><td data-sort='13.4 MB'>13.4 MB</td><td class='muted'>Custom_Hero_Survival_K2.9_Z2.6.w3x</td><td class='muted'>K2.9/Z2.6-Version</td></tr><tr class='searchable'><td>Dalaran Siege v1.19</td><td><span class='pill'>Siege/Strategy</span></td><td data-sort='0.4 MB'>0.4 MB</td><td class='muted'>Dalaran_Siege_v1.19~2.w3x</td><td class='muted'>Belagerungs-Map</td></tr><tr class='searchable'><td>DBZ Tribute Elite 2.5 1.6c</td><td><span class='pill'>Hero/Arena RPG</span></td><td data-sort='5.0 MB'>5.0 MB</td><td class='muted'>DBZ Tribute Elite 2.5 1.6c.w3x</td><td class='muted'>DBZ-Tribute-Map</td></tr><tr class='searchable'><td>Element TD 4.3d beta 6</td><td><span class='pill'>Tower Defense</span></td><td data-sort='7.0 MB'>7.0 MB</td><td class='muted'>Element TD 4.3d beta 6.w3x</td><td class='muted'>Element-Kombinations-TD</td></tr><tr class='searchable'><td>Footmen Frenzy 5.9.7</td><td><span class='pill'>Footmen Wars</span></td><td data-sort='0.6 MB'>0.6 MB</td><td class='muted'>Footmen Frenzy 5.9.7 (2).w3x</td><td class='muted'>Klassische Frenzy-Map</td></tr><tr class='searchable'><td>[BK's] Gem TD v4.0e</td><td><span class='pill'>Tower Defense (Maze)</span></td><td data-sort='0.2 MB'>0.2 MB</td><td class='muted'>Gem TD v4.0e ([BK's]GemTDv4.0e.w3x)</td><td class='muted'>Gem-Kombinations/Maze-TD</td></tr><tr class='searchable'><td>Green Circle TD Ancient Isles 4.1.2b PRO</td><td><span class='pill'>Tower Defense</span></td><td data-sort='54.3 MB'>54.3 MB</td><td class='muted'>Green Circle TD Ancient Isles 4.1.2b PRO.w3x</td><td class='muted'>Große PRO-Version</td></tr><tr class='searchable'><td>Green Circle TD Ancient Isles 4.1.3c Perf</td><td><span class='pill'>Tower Defense</span></td><td data-sort='53.7 MB'>53.7 MB</td><td class='muted'>Green Circle TD Ancient Isles 4.1.3c Perf.w3x</td><td class='muted'>Performance-Version</td></tr><tr class='searchable'><td>Green Circle TD Around SS 3.0b</td><td><span class='pill'>Tower Defense</span></td><td data-sort='3.9 MB'>3.9 MB</td><td class='muted'>Green Circle TD Around SS 3.0b.w3x</td><td class='muted'>Around-SS-Variante</td></tr><tr class='searchable'><td>Green Circle TD Eternal 1.7 (long, fixed)</td><td><span class='pill'>Tower Defense</span></td><td data-sort='111.9 MB'>111.9 MB</td><td class='muted'>Green Circle TD Eternal 1.7 long version fixed_ozzycp.w3x</td><td class='muted'>Sehr groß; lange Version</td></tr><tr class='searchable'><td>Green Circle TD Eternal 2025 1.6c</td><td><span class='pill'>Tower Defense</span></td><td data-sort='73.3 MB'>73.3 MB</td><td class='muted'>Green Circle TD Eternal 2025 1_6c.w3x</td><td class='muted'>2025-Edition</td></tr><tr class='searchable'><td>Green Circle TD vEUR 1.0c_25</td><td><span class='pill'>Tower Defense</span></td><td data-sort='3.5 MB'>3.5 MB</td><td class='muted'>Green Circle TD vEUR 1.0c_25.w3x</td><td class='muted'>EUR-Version</td></tr><tr class='searchable'><td>Green TD Apocalypse 1.0p</td><td><span class='pill'>Tower Defense</span></td><td data-sort='18.5 MB'>18.5 MB</td><td class='muted'>Green TD Apocalypse 1.0p.w3x</td><td class='muted'>Apocalypse-Variante</td></tr><tr class='searchable'><td>Green TD Apocalypse 1.0u</td><td><span class='pill'>Tower Defense</span></td><td data-sort='18.5 MB'>18.5 MB</td><td class='muted'>Green TD Apocalypse 1.0u.w3x</td><td class='muted'>Apocalypse-Update</td></tr><tr class='searchable'><td>Green TD Apocalypse v1.7(p)</td><td><span class='pill'>Tower Defense</span></td><td data-sort='18.5 MB'>18.5 MB</td><td class='muted'>Green_TD_Apocalypse_v1.7(p).w3x</td><td class='muted'>Spätere Apocalypse-Version</td></tr><tr class='searchable'><td>Green TD Autumn v4.5 RaZeR Fix (~2)</td><td><span class='pill'>Tower Defense</span></td><td data-sort='31.1 MB'>31.1 MB</td><td class='muted'>Green_TD_Autumn_v4.5_RaZeR_Fix~2.w3x</td><td class='muted'>Autumn/RaZeR-Fix</td></tr><tr class='searchable'><td>Green TD Autumn v4.5 RaZeR Fix (~3)</td><td><span class='pill'>Tower Defense</span></td><td data-sort='31.1 MB'>31.1 MB</td><td class='muted'>Green_TD_Autumn_v4.5_RaZeR_Fix~3.w3x</td><td class='muted'>Autumn/RaZeR-Fix (weitere Kopie)</td></tr><tr class='searchable'><td>Green TD Exa v20.0</td><td><span class='pill'>Tower Defense</span></td><td data-sort='30.4 MB'>30.4 MB</td><td class='muted'>Green TD Exa v20.0.w3x</td><td class='muted'>Exa-Serie</td></tr><tr class='searchable'><td>Green TD Exa v21.0</td><td><span class='pill'>Tower Defense</span></td><td data-sort='30.9 MB'>30.9 MB</td><td class='muted'>Green TD Exa v21.0.w3x</td><td class='muted'>Neuere Exa-Version</td></tr><tr class='searchable'><td>Green TD Mega MIX Star</td><td><span class='pill'>Tower Defense</span></td><td data-sort='49.8 MB'>49.8 MB</td><td class='muted'>Green TD Mega MIX Star.w3x</td><td class='muted'>MIX-Variante</td></tr><tr class='searchable'><td>Green TD Mega Winter 2.0 Perf</td><td><span class='pill'>Tower Defense</span></td><td data-sort='23.1 MB'>23.1 MB</td><td class='muted'>Green TD Mega Winter 2.0 Perf.w3x</td><td class='muted'>Winter/Perf-Version</td></tr><tr class='searchable'><td>Green TD Reforged 6G</td><td><span class='pill'>Tower Defense</span></td><td data-sort='18.5 MB'>18.5 MB</td><td class='muted'>Green TD Reforged 6G.w3x</td><td class='muted'>Reforged-Edition</td></tr><tr class='searchable'><td>Green TD Summer 5.1</td><td><span class='pill'>Tower Defense</span></td><td data-sort='30.7 MB'>30.7 MB</td><td class='muted'>Green TD Summer 5.1.w3x</td><td class='muted'>Summer-Serie</td></tr><tr class='searchable'><td>Green TD Summer 5.2</td><td><span class='pill'>Tower Defense</span></td><td data-sort='30.9 MB'>30.9 MB</td><td class='muted'>Green TD Summer 5.2.w3x</td><td class='muted'>Neuere Summer-Version</td></tr><tr class='searchable'><td>Green TD Eternal Insane FFA v4 (Fire/Observer 20s)</td><td><span class='pill'>Tower Defense/FFA</span></td><td data-sort='118.5 MB'>118.5 MB</td><td class='muted'>Green_TD_Eternal_Insane_FFA_v4_Fire_Observer_20s.w3x</td><td class='muted'>Größte Datei; Insane-FFA</td></tr><tr class='searchable'><td>Green TD HappyNewYear 1.0a MRX 2FIX</td><td><span class='pill'>Tower Defense</span></td><td data-sort='31.1 MB'>31.1 MB</td><td class='muted'>Green_TD_HappyNewYear_1.0a_MRX_2FIX~1.w3x</td><td class='muted'>Event-Version</td></tr><tr class='searchable'><td>Green TD Pros 9.30y ML</td><td><span class='pill'>Tower Defense</span></td><td data-sort='47.8 MB'>47.8 MB</td><td class='muted'>Green_TD_Pros_9.30y_ML.w3x</td><td class='muted'>Pros-Version</td></tr><tr class='searchable'><td>Kerbenog TD v2.4 Legends (~2)</td><td><span class='pill'>Tower Defense</span></td><td data-sort='6.4 MB'>6.4 MB</td><td class='muted'>KerbenogTDv2.4Legends~2.w3x</td><td class='muted'>Kerbenog-Spin-off</td></tr><tr class='searchable'><td>Life of a Peasant (LOAP) A1 15</td><td><span class='pill'>RPG/Roleplay</span></td><td data-sort='0.6 MB'>0.6 MB</td><td class='muted'>LOAP_A1_15.w3x</td><td class='muted'>Roleplay-Klassiker</td></tr><tr class='searchable'><td>Orc Gladiators 1.39hd</td><td><span class='pill'>Arena Survival</span></td><td data-sort='10.2 MB'>10.2 MB</td><td class='muted'>Orc_Gladiators_1.39hd.w3x</td><td class='muted'>Ältere HD-Version</td></tr><tr class='searchable'><td>Orc Gladiators 1.82b</td><td><span class='pill'>Arena Survival</span></td><td data-sort='10.2 MB'>10.2 MB</td><td class='muted'>Orc_Gladiators_1.82b.w3x</td><td class='muted'>Version 1.82b</td></tr><tr class='searchable'><td>Orc Gladiators 1.82b (~1)</td><td><span class='pill'>Arena Survival</span></td><td data-sort='10.2 MB'>10.2 MB</td><td class='muted'>Orc_Gladiators_1.82b~1.w3x</td><td class='muted'>Duplikat/Copy</td></tr><tr class='searchable'><td>Orc Gladiators 1.82c</td><td><span class='pill'>Arena Survival</span></td><td data-sort='10.2 MB'>10.2 MB</td><td class='muted'>Orc_Gladiators_1.82c.w3x</td><td class='muted'>Neuere 1.82c-Version</td></tr><tr class='searchable'><td>Shopping Maul FTW 1.1</td><td><span class='pill'>Tower Defense/Maul</span></td><td data-sort='0.9 MB'>0.9 MB</td><td class='muted'>Shopping_Maul_FTW_1.1.w3x</td><td class='muted'>Einkaufszentrum-Maul</td></tr><tr class='searchable'><td>Sunken City v2.5.2e</td><td><span class='pill'>Koop-RPG/Dungeon</span></td><td data-sort='2.8 MB'>2.8 MB</td><td class='muted'>Sunken City v2.5.2e.w3x</td><td class='muted'>Dungeon-Crawler</td></tr><tr class='searchable'><td>Survival Chaos Reborn v1.59c</td><td><span class='pill'>Tug-of-War/Strategy</span></td><td data-sort='96.5 MB'>96.5 MB</td><td class='muted'>SurvivalChaosReborn_v1.59c.w3x</td><td class='muted'>Sehr groß; Auto-Spawn-Armeen</td></tr><tr class='searchable'><td>Uther Party 1.14 PL</td><td><span class='pill'>Minigames/Party</span></td><td data-sort='0.7 MB'>0.7 MB</td><td class='muted'>Uther Party 1.14 PL.w3x</td><td class='muted'>Party-Minigames</td></tr><tr class='searchable'><td>White TD 9.77p fix5</td><td><span class='pill'>Tower Defense</span></td><td data-sort='6.7 MB'>6.7 MB</td><td class='muted'>White-TD-9.77p-fix5.w3x</td><td class='muted'>White-TD Fix-Version</td></tr><tr class='searchable'><td>YouTD v1.10c R3</td><td><span class='pill'>RPG-Tower Defense</span></td><td data-sort='10.0 MB'>10.0 MB</td><td class='muted'>YouTD v1.10c R3.w3x</td><td class='muted'>YouTD-Version</td></tr><tr class='searchable'><td>YouTD W3 v1.2d dungeon</td><td><span class='pill'>RPG-Tower Defense</span></td><td data-sort='11.5 MB'>11.5 MB</td><td class='muted'>YouTD W3 v1.2d dungeon.w3x</td><td class='muted'>Dungeon-Theme</td></tr><tr class='searchable'><td>YouTD RF v1.2d icecrown</td><td><span class='pill'>RPG-Tower Defense</span></td><td data-sort='11.6 MB'>11.6 MB</td><td class='muted'>YouTD RF v1.2d icecrown.w3x</td><td class='muted'>Icecrown/Ref-Version</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><strong>Auffälligkeiten:</strong> <span class="muted">"burbennog endless spawn.w3x" ist doppelt vorhanden. Es gibt mehrere Versionen parallel (z. B. Green TD Exa v20/v21, Orc Gladiators 1.82b/c, Autumn RaZeR Fix ~2/~3). Sehr große Maps (73–118 MB) können in älteren WC3-Versionen lange laden oder instabil sein.</span></div>
+  </section>
+</main>
+<footer>
+  Erstellt als lokale HTML-Datei (index.html). Quellen: Community-Guides/Foren/YouTube + deine Drive-Mapsammlung. Warcraft III ist Eigentum von Blizzard Entertainment; Map-Credits liegen bei den jeweiligen Autoren.
+</footer>
+<script>
+  const input = document.getElementById('searchInput');
+  const searchable = Array.from(document.querySelectorAll('.searchable'));
+  input.addEventListener('input', () => {
+    const q = input.value.toLowerCase().trim();
+    searchable.forEach(el => {
+      const text = el.textContent.toLowerCase();
+      el.classList.toggle('hidden', q && !text.includes(q));
+    });
+  });
+
+  function parseSize(s){
+    if(!s) return 0;
+    const m = s.trim().match(/^([0-9.]+)\s*(KB|MB|GB)$/i);
+    if(!m) return 0;
+    const n = parseFloat(m[1]);
+    const unit = m[2].toUpperCase();
+    const mult = unit==='GB'?1024*1024:unit==='MB'?1024:1;
+    return n*mult;
+  }
+
+  const table = document.getElementById('mapsTable');
+  const headers = Array.from(table.querySelectorAll('th'));
+  let sortState = {};
+  headers.forEach((th, idx) => {
+    th.addEventListener('click', () => {
+      const type = th.dataset.type || 'text';
+      const dir = sortState[idx] === 'asc' ? 'desc' : 'asc';
+      sortState = {[idx]: dir};
+      const tbody = table.tBodies[0];
+      const rows = Array.from(tbody.querySelectorAll('tr'));
+      rows.sort((a,b) => {
+        let av = a.children[idx].innerText.trim();
+        let bv = b.children[idx].innerText.trim();
+        let cmp = 0;
+        if(type==='size') cmp = parseSize(av) - parseSize(bv);
+        else cmp = av.localeCompare(bv, 'de', {numeric:true, sensitivity:'base'});
+        return dir==='asc' ? cmp : -cmp;
+      });
+      rows.forEach(r=>tbody.appendChild(r));
+    });
+  });
+</script>
+</body>
+</html>
